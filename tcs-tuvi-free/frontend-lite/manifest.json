@@ -1,0 +1,15 @@
+{
+  "name": "Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa",
+  "short_name": "Tử Vi Miễn Phí",
+  "description": "Lập lá số Tử Vi 12 cung miễn phí — Thái Ất Kim Hoa (TCS-PLATFORM).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F2",
+  "theme_color": "#7A2321",
+  "lang": "vi",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

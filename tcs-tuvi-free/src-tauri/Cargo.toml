@@ -1,0 +1,18 @@
+[package]
+name = "tcs-tuvi-free"
+version = "0.1.0"
+description = "Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa"
+authors = ["TCS-PLATFORM"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[lib]
+name = "tcs_tuvi_free_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]

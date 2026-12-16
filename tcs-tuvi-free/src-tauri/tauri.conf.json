@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Phần Mềm Tử Vi Miễn Phí",
+  "version": "0.1.0",
+  "identifier": "net.thaiatkimhoa.tuvifree",
+  "build": {
+    "frontendDist": "../frontend-lite"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa",
+        "width": 480,
+        "height": 860,
+        "minWidth": 380,
+        "minHeight": 640,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Productivity",
+    "shortDescription": "Phần mềm Tử Vi miễn phí — Thái Ất Kim Hoa",
+    "longDescription": "Lập lá số Tử Vi 12 cung miễn phí, siêu nhẹ, kết nối TCS-PLATFORM."
+  }
+}

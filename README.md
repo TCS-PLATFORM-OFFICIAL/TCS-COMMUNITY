@@ -11,6 +11,18 @@
 
 ---
 
+## 🔮 Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa
+
+Ứng dụng **lập lá số Tử Vi 12 cung miễn phí**, siêu nhẹ, chạy ngay trên điện thoại lẫn máy tính — do TCS-PLATFORM phát hành.
+
+- **Dùng ngay (không cần tải):** [tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/](https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/)
+- **Xem miễn phí:** lá số 12 cung (14 chính tinh + đại vận 10 năm), lịch âm dương – tiết khí, tóm tắt 1 phút Mệnh–Thân, nhịp 4 trục cuộc đời.
+- **Nâng cấp chuyên sâu** (13 Chuyên Đề 5 Khối · SWOT · Cẩm Nang Hàng Ngày · Thầy Tư Vấn Tiểu Ất · PDF 5 Khối) tại [thaiatkimhoa.net](https://thaiatkimhoa.net).
+
+📖 **Hướng dẫn tải – cài đặt – sử dụng & bảng giá chi tiết:** [tcs-tuvi-free/README.md](tcs-tuvi-free/README.md)
+
+---
+
 ## What is this?
 
 `tcs-macro-pulse` is the **open-source L1-L3 macro data pipeline** powering [TCS-PLATFORM](https://tcs-platform-rust.vercel.app) — a Vietnamese investment intelligence system.

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#7A2321" />
+  <title>Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <style>
+    :root { --son:#7A2321; --kim:#B8860B; --giay:#FAF7F2; --giay2:#FFFDF9; }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--giay); color:#292524; line-height:1.6; }
+    .wrap { max-width: 640px; margin: 0 auto; padding: 16px; }
+    header { text-align:center; margin-bottom:16px; }
+    header h1 { font-family: Georgia, serif; color: var(--son); font-size:1.35rem; }
+    header p { color:#78716c; font-size:.85rem; margin-top:4px; }
+    .card { background: var(--giay2); border:1px solid #e7e5e4; border-radius:16px; padding:16px; box-shadow:0 8px 24px rgba(122,35,33,.06); margin-bottom:14px; }
+    .kicker { font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--kim); font-weight:700; margin-bottom:8px; }
+    label { display:block; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:#57534e; margin-top:10px; }
+    input, select { width:100%; padding:10px; border:1px solid #d6d3d1; border-radius:10px; font-size:.95rem; margin-top:4px; background:#FDFBF7; }
+    .row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; }
+    button.cta { width:100%; margin-top:14px; padding:12px; border:0; border-radius:12px; background:linear-gradient(90deg,#8B2624,#6E1C1A); color:#FDE68A; font-weight:700; font-size:.95rem; cursor:pointer; }
+    button.cta:disabled { opacity:.6; }
+    .err { color:#be123c; font-size:.8rem; margin-top:8px; }
+    .stars { display:flex; flex-wrap:wrap; gap:6px; }
+    .star { background:#F3EFE6; border-radius:999px; padding:3px 9px; font-size:.78rem; }
+    .star.chinh { background:var(--son); color:#FDE68A; }
+    .lock { border:1px dashed var(--kim); background:#FBF8F2; border-radius:14px; padding:12px; text-align:center; margin-bottom:10px; }
+    .lock b { color:var(--son); }
+    .lock a { display:inline-block; margin-top:8px; padding:8px 14px; border-radius:10px; background:linear-gradient(90deg,#8B2624,#6E1C1A); color:#FDE68A; text-decoration:none; font-size:.82rem; font-weight:700; }
+    .axis { display:flex; align-items:center; gap:8px; font-size:.75rem; margin:4px 0; }
+    .bar { height:8px; border-radius:999px; background:#e7e5e4; flex:1; overflow:hidden; }
+    .bar i { display:block; height:100%; border-radius:999px; background:#0D9488; }
+    table { width:100%; border-collapse:collapse; font-size:.8rem; }
+    th, td { text-align:left; padding:6px 4px; border-bottom:1px solid #f5f5f4; }
+    th { color:var(--son); font-size:.7rem; text-transform:uppercase; letter-spacing:.05em; }
+    footer { text-align:center; color:#a8a29e; font-size:.72rem; margin:16px 0; }
+    .watermark { text-align:center; color:var(--kim); font-size:.72rem; margin-top:8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🔮 Phần Mềm Tử Vi Miễn Phí</h1>
+      <p>Thái Ất Kim Hoa · Lập lá số 12 cung — siêu nhẹ, không cần cài đặt</p>
+    </header>
+
+    <div class="card">
+      <div class="kicker">Nhập thông tin sinh</div>
+      <div class="row3">
+        <div><label>Ngày</label><input id="d" type="number" min="1" max="31" value="4" /></div>
+        <div><label>Tháng</label><input id="m" type="number" min="1" max="12" value="1" /></div>
+        <div><label>Năm</label><input id="y" type="number" min="1900" max="2100" value="1976" /></div>
+      </div>
+      <div class="row">
+        <div><label>Giờ (0–23)</label><input id="h" type="number" min="0" max="23" value="20" /></div>
+        <div><label>Phút</label><input id="min" type="number" min="0" max="59" value="0" /></div>
+      </div>
+      <div class="row">
+        <div><label>Giới tính</label>
+          <select id="g"><option value="Nam">Nam</option><option value="Nữ">Nữ</option></select>
+        </div>
+        <div><label>Kinh độ nơi sinh</label><input id="lon" type="number" step="0.01" value="105.32" /></div>
+      </div>
+      <button class="cta" id="go">Lập lá số miễn phí</button>
+      <div class="err" id="err"></div>
+    </div>
+
+    <div id="result" style="display:none">
+      <div class="card">
+        <div class="kicker">Lịch âm dương hôm nay</div>
+        <div id="lich"></div>
+      </div>
+
+      <div class="card">
+        <div class="kicker">Bản đồ 12 cung</div>
+        <div id="cung"></div>
+      </div>
+
+      <div class="card">
+        <div class="kicker">Tóm tắt 1 phút — Mệnh & Thân</div>
+        <div id="tomtat"></div>
+      </div>
+
+      <div class="card">
+        <div class="kicker">Nhịp 4 trục cuộc đời</div>
+        <div id="truc"></div>
+      </div>
+
+      <div class="kicker">Tính năng chuyên sâu (bản đầy đủ)</div>
+      <div class="lock"><b>🔒 Ma trận SWOT 2×2</b><div>Điểm mạnh · yếu · cơ hội · rủi ro từng mảng cuộc sống.</div><a id="lk-swot" href="#">Mở khóa trên TCS-PLATFORM</a></div>
+      <div class="lock"><b>🔒 13 Chuyên Đề 5 Khối</b><div>Sự nghiệp · Tài bạch · Hôn nhân · Sức khỏe…</div><a id="lk-cd" href="#">Mở khóa trên TCS-PLATFORM</a></div>
+      <div class="lock"><b>🔒 Thầy Tư Vấn Tiểu Ất</b><div>Hỏi đáp trực tiếp theo lá số của bạn.</div><a id="lk-ai" href="#">Mở khóa trên TCS-PLATFORM</a></div>
+      <div class="lock"><b>🔒 Giao thoa Thiên Cơ Sách 2027</b><div>Kết hợp nhịp cá nhân với vĩ mô thị trường.</div><a id="lk-tcs" href="#">Mở khóa trên TCS-PLATFORM</a></div>
+      <div class="lock"><b>🔒 Xuất báo cáo PDF 5 Khối</b><div>Bản báo cáo đầy đủ, đóng dấu thương hiệu.</div><a id="lk-pdf" href="#">Mở khóa trên TCS-PLATFORM</a></div>
+    </div>
+
+    <footer>Nội dung mang tính tham khảo — không phải lời khuyên đầu tư, y tế hay pháp lý.</footer>
+    <div class="watermark">thaiatkimhoa.net · Thiên Cơ Sách</div>
+  </div>
+
+  <script>
+    const API = 'https://tcs-backend-ytu6.onrender.com/api/tuvi/lite-preview';
+    const UPGRADE = 'https://thaiatkimhoa.net/dinh-huong-ca-nhan';
+    let current = null;
+
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+    function upgradeUrl() {
+      if (!current) return '#';
+      const bd = current.profile.birth_date.split('-');
+      const bt = current.profile.birth_time.split(':');
+      const p = new URLSearchParams({
+        auto_fill: '1',
+        d: bd[2], m: bd[1], y: bd[0],
+        h: bt[0], min: bt[1],
+        g: current.profile.gender,
+        lon: String(current.profile.longitude),
+        source: 'github_free_app'
+      });
+      return UPGRADE + '?' + p.toString();
+    }
+
+    function render(d) {
+      current = d;
+      $('result').style.display = 'block';
+      const l = d.lich_am_duong || {};
+      $('lich').innerHTML = esc(`${l.duong_lich} · ${l.am_lich} · ${l.can_chi_ngay} · Tiết ${l.tiet_khi}`);
+
+      const ls = d.la_so || {};
+      const byChi = ls.cung_by_chi || {};
+      let cungHtml = '<table><thead><tr><th>Cung</th><th>Địa chi</th><th>Sao chính</th></tr></thead><tbody>';
+      for (const [chi, ten] of Object.entries(byChi)) {
+        const chinh = (ls.chinh_tinh || {})[chi] || [];
+        cungHtml += `<tr><td>${esc(ten)}</td><td>${esc(chi)}</td><td>${esc(chinh.join(', '))}</td></tr>`;
+      }
+      cungHtml += '</tbody></table>';
+      cungHtml += `<div class="kicker" style="margin-top:10px">Đại vận 10 năm</div>`;
+      cungHtml += '<table><thead><tr><th>Từ tuổi</th><th>Đến tuổi</th><th>Cung</th></tr></thead><tbody>';
+      for (const dv of (ls.dai_van || [])) {
+        cungHtml += `<tr><td>${esc(dv.tuoi_khoi)}</td><td>${esc(dv.tuoi_ket)}</td><td>${esc(dv.cung_chi)}</td></tr>`;
+      }
+      cungHtml += '</tbody></table>';
+      $('cung').innerHTML = cungHtml;
+
+      const k1 = d.khoi_1_menh_than || {};
+      const hs = k1.ho_so || {};
+      $('tomtat').innerHTML =
+        `<p><b>Cung Mệnh ${esc(hs['Cung Mệnh'] || '')} · Cung Thân ${esc(hs['Cung Thân'] || '')} · Cục ${esc(hs['Cục'] || '')}</b></p>` +
+        `<p style="margin-top:6px">${esc(k1.buc_tranh_tong_the || '')}</p>`;
+
+      const rows = d.chart_1_nhip_4_truc || [];
+      let trucHtml = '';
+      for (const r of rows) {
+        const v = Number(r.noi_luc_ban_linh ?? 0);
+        const pct = Math.max(4, Math.min(100, Math.round(((v + 6) / 12) * 100)));
+        trucHtml += `<div class="axis"><span style="width:110px">${esc(r.tuoi || '')} tuổi</span><div class="bar"><i style="width:${pct}%"></i></div>${r.is_current ? '<b style="color:var(--son)">▶</b>' : ''}</div>`;
+      }
+      $('truc').innerHTML = trucHtml || '<p>Chưa có dữ liệu.</p>';
+
+      ['lk-swot','lk-cd','lk-ai','lk-tcs','lk-pdf'].forEach((id) => { $(id).href = upgradeUrl(); });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    async function go() {
+      $('err').textContent = '';
+      const btn = $('go');
+      btn.disabled = true;
+      btn.textContent = 'Đang lập lá số…';
+      const profile = {
+        birth_date: `${$('y').value}-${String($('m').value).padStart(2,'0')}-${String($('d').value).padStart(2,'0')}`,
+        birth_time: `${String($('h').value).padStart(2,'0')}:${String($('min').value).padStart(2,'0')}:00`,
+        gender: $('g').value,
+        longitude: Number($('lon').value || 105.32),
+        calendar_type: 'duong_lich',
+        view_year: 2026
+      };
+      try {
+        const res = await fetch(API, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ profile })
+        });
+        const d = await res.json();
+        if (!res.ok) throw new Error(d.detail || 'Lỗi máy chủ');
+        if (d.bi_gioi_han) { $('err').textContent = d.thong_bao || 'Quá lượt, thử lại sau.'; return; }
+        render({ ...d, profile });
+      } catch (e) {
+        $('err').textContent = 'Không kết nối được máy chủ. Vui lòng thử lại.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Lập lá số miễn phí';
+      }
+    }
+
+    $('go').addEventListener('click', go);
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>

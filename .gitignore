@@ -25,4 +25,6 @@ htmlcov/
 *.json
 !examples/*.json
 !track-record/data/*.json
+!tcs-tuvi-free/frontend-lite/manifest.json
+!tcs-tuvi-free/src-tauri/tauri.conf.json
 *.log
