@@ -1,141 +1,147 @@
-# 🔮 Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa
+# Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa · TCS-PLATFORM
 
-> Ứng dụng lập lá số Tử Vi **miễn phí, siêu nhẹ**, chạy được ngay trên **điện thoại (iPhone / Android)** lẫn **máy tính (Windows / macOS)** — do **TCS-PLATFORM** phát hành.
->
-> Không cần cài đặt phức tạp. Mở là dùng. Mất chưa tới 30 giây để lập lá số đầu tiên của bạn.
+> **Tử Vi tinh môn hiện · Lộc Mã Tam kỳ xuất · Đắc thiên địa nhân hợp · Phú quý mãn môn khai**
 
-**Dùng ngay trên web (không cần tải):** 👉 [tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/](https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/)
+**TCS-PLATFORM xin chào bạn — chúc bạn một ngày mới tràn đầy năng lượng, tình yêu và sự may mắn!**
+
+Ứng dụng Tử Vi **miễn phí, siêu nhẹ** (< 2MB), chạy ngay trên **điện thoại (iPhone/Android) lẫn máy tính (Windows/macOS)** — không cần đăng ký, không cần tải nặng, do **TCS-PLATFORM** phát hành.
 
 ---
 
-## ✨ Bản miễn phí cho bạn XEM GÌ?
+## ✨ Bản miễn phí này cho bạn điều gì?
 
-Hoàn toàn **0 đồng**, xem được ngay và mãi mãi:
+Chỉ cần nhập **ngày – giờ sinh**, bạn nhận ngay trong vài giây:
 
-| Tính năng | Mô tả |
+| 🎁 Tính năng | Ý nghĩa đời thường |
 |---|---|
-| 🗺️ **Lá số 12 cung** | Vị trí 14 chính tinh + phụ tinh + Đại vận 10 năm |
-| 📅 **Lịch âm dương hôm nay** | Ngày âm, ngày dương, tiết khí, can chi trong ngày |
-| ⚡ **Tóm tắt 1 phút** | Bức tranh tổng thể cung Mệnh – cung Thân của bạn |
-| 📈 **Nhịp 4 trục cuộc đời** | Thấy rõ 12 chặng 10 năm — lúc nào tiến, lúc nào thủ |
+| 🔮 **Lá số Tử Vi 12 cung** | Xem 12 cung Mệnh – Tài – Quan – Phu Thê… mỗi cung có sao chính, sao phụ và hồ sơ Mệnh–Thân–Cục |
+| 📊 **Đại vận 10 năm** | Biết từng chặng đời (10 năm) đi qua cung nào |
+| 📅 **Lịch âm dương tháng** | Xem lịch âm – dương cả tháng, kèm can chi từng ngày |
+| ✍️ **Ghi chú theo ngày** | Chọn ngày, ghi kế hoạch — lưu ngay trên máy, không sợ mất |
+| 📖 **Nhật ký cuối ngày** | Đối chiếu điều đã xảy ra so với dự báo |
+| 📅 **Cẩm Nang Hàng Ngày** | Nhật hạn hôm nay, Tứ Hóa, SWOT (mạnh/yếu/cơ hội/rủi ro), 3 nên làm / 3 tránh, luận 12 cung, hoạch định hôm nay |
+| 🌐 **Toàn cảnh TCS hôm nay** | Nhật báo vĩ mô + TCI Morning Brief + Macro Risks rút gọn |
+| 📈 **Nhịp 4 trục cuộc đời** | Nhìn nhanh các mốc thăng trầm chính |
 
-> 💡 Bạn chỉ cần biết **ngày, giờ sinh, giới tính và nơi sinh (kinh độ)** là đủ. App tự lo phần còn lại.
+> 💡 **Vì sao nên dùng?** Bạn không cần thuộc lòng hàng trăm sao. App làm sẵn phép tính chuẩn và diễn giải bằng **tiếng Việt đời thường, dễ hiểu** — để bạn hiểu nhịp của mình hôm nay: nên chủ động việc gì, nên cẩn trọng chỗ nào.
 
 ---
 
-## 📱 Cách tải & cài đặt (1 chạm)
+## 📱 Cách cài đặt (1 phút, không cần App Store / CH Play)
 
-### Cách 1 — Dùng ngay trên điện thoại (PWA, không cần App Store / CH Play)
+### Trên điện thoại
 
-Chỉ cần **thêm vào màn hình chính** một lần, app sẽ hiện ra như một ứng dụng thật:
-
-| Thiết bị | Các bước |
+| Thiết bị | Cách làm (bấm theo thứ tự) |
 |---|---|
-| **iPhone (Safari)** | Mở link → bấm nút **Chia sẻ** (hình vuông mũi tên) → chọn **"Thêm vào màn hình chính"** → **Thêm** |
-| **Android (Chrome)** | Mở link → bấm **Menu ⋮** (3 chấm) → chọn **"Thêm vào màn hình chính"** |
-| **Máy tính (Chrome / Edge)** | Mở link → bấm **biểu tượng cài đặt** trên thanh địa chỉ |
+| **iPhone (iOS)** | Mở **Safari** → vào địa chỉ app → bấm nút **Chia sẻ** (ô vuông có mũi tên ↑) → chọn **"Thêm vào Màn hình chính"** → **Thêm** |
+| **Android** | Mở **Chrome** → vào địa chỉ app → bấm menu **⋮ (3 chấm)** → **"Thêm vào Màn hình chính"** → **Thêm** |
 
-Xong! Từ lần sau, bấm vào biểu tượng app là vào thẳng — **không tốn bộ nhớ đáng kể** (dung lượng < 2MB).
+Sau đó app hiện như một **ứng dụng thật** trên màn hình điện thoại, bấm là mở, dùng được cả khi lướt nhanh.
 
-### Cách 2 — Tải bộ cài cho máy tính (Windows / macOS)
+### Trên máy tính (PC / laptop)
 
-- Bộ cài desktop (file **`.exe`** cho Windows, **`.dmg`** cho macOS) được **tự động đóng gói và đăng ở mục [Releases](https://github.com/TCS-PLATFORM-OFFICIAL/TCS-COMMUNITY/releases)** khi TCS-PLATFORM phát hành bản desktop.
-- Tải file về → chạy → cài như một phần mềm bình thường (~6MB).
-
-> ⏳ Bản desktop đầu tiên đang trong quá trình phát hành. Trong lúc chờ, bạn **dùng ngay bản web** ở Cách 1 — tính năng y hệt.
-
----
-
-## 🧭 Hướng dẫn sử dụng (3 bước)
-
-1. **Nhập thông tin sinh** của bạn:
-   - Ngày / tháng / năm sinh (dương lịch).
-   - Giờ và phút sinh (0–23 giờ).
-   - Giới tính: Nam / Nữ.
-   - **Kinh độ nơi sinh** (bạn có thể gõ tên tỉnh/thành vào Google để lấy con số kinh độ, ví dụ Hà Nội ≈ 105.83, TP.HCM ≈ 106.66).
-2. Bấm nút **"Lập lá số miễn phí"**.
-3. Xem kết quả ngay bên dưới: **lịch âm dương → bản đồ 12 cung → tóm tắt Mệnh–Thân → nhịp 4 trục cuộc đời**.
-
-> 🎯 **Mẹo:** nếu bạn không chắc giờ sinh của mình có chính xác không — đừng lo, bản đầy đủ có tính năng **"Kiểm tra nghi vấn giờ sinh"** giúp bạn xác minh (xem mục bên dưới).
-
----
-
-## 🔓 Muốn xem các chức năng cao cấp? Làm 3 việc sau
-
-Các thẻ **🔒 (khóa)** trong app là những phân tích chuyên sâu. Để mở khóa:
-
-1. **Bấm nút "Mở khóa trên TCS-PLATFORM"** ở bất kỳ thẻ khóa nào — app sẽ tự đưa bạn sang [thaiatkimhoa.net](https://thaiatkimhoa.net) **kèm sẵn thông tin sinh** (không cần nhập lại).
-2. **Tạo tài khoản miễn phí** (nếu chưa có).
-3. **Chọn gói phù hợp** và thanh toán bằng **chuyển khoản ngân hàng (quét mã VietQR)** — hệ thống tự mở khóa trong vài phút.
-
-### Các tính năng cao cấp bạn sẽ mở được
-
-| Tính năng | Lợi ích cụ thể |
+| Hệ điều hành | Cách làm |
 |---|---|
-| **13 Chuyên Đề 5 Khối** (Sự nghiệp, Tài bạch, Hôn nhân, Sức khỏe, Con cái…) | Phân tích sâu từng mảng cuộc sống: tóm tắt → luận giải → bảng cách cục → ma trận SWOT → biểu đồ 10 năm |
-| **Ma trận SWOT 2×2** | Điểm mạnh · điểm yếu · cơ hội · rủi ro của chính bạn |
-| **Tứ Hóa Đại vận · Lưu niên · Nguyệt vận · Nhật hạn** | Biết hôm nay, tháng này, năm này nên tiến hay nên thủ |
-| **Cẩm Nang Hàng Ngày** | Mỗi sáng biết hôm nay nên làm gì, nên tránh gì |
-| **Thầy Tư Vấn Tiểu Ất** | Hỏi – đáp trực tiếp theo lá số của bạn (tài chính, sự nghiệp, gia đạo…) |
-| **Kiểm tra nghi vấn giờ sinh** | Xác minh giờ sinh của bạn có đúng không (so 3 lá số liền kề) |
-| **Giao thoa Thiên Cơ Sách 2027** | Kết hợp nhịp cá nhân với vĩ mô thị trường — tránh đi ngược sóng |
-| **Xuất báo cáo PDF 5 Khối** | Bản báo cáo đầy đủ, đóng dấu thương hiệu, gửi tặng người thân |
+| **Windows / macOS** (dùng Chrome hoặc Edge) | Mở địa chỉ app → bấm **biểu tượng cài đặt** (hình màn hình + mũi tên) trên thanh địa chỉ → **Cài đặt** |
+| Hoặc đơn giản nhất | Cứ mở thẳng địa chỉ app trong trình duyệt là dùng ngay, không cần cài gì |
+
+> ⏳ **Bản desktop (.exe cho Windows)** đang được đóng gói — khi có sẽ đặt ở mục **Releases** của kho này để tải về cài như phần mềm thường.
 
 ---
 
-## 💰 Bảng giá (phễu — trả đúng thứ bạn cần)
+## 🤖 Không rành máy tính? Để AI cài giúp bạn (1 phút)
 
-> Thanh toán **chuyển khoản VietQR** (VND). Giá đã bao gồm mọi chi phí.
+Bạn **không cần biết kỹ thuật**. Bạn có thể nhờ **AI miễn phí** — như **ChatGPT, Claude, Gemini, Copilot, hoặc AI trong Zalo** — cài và hướng dẫn giúp bằng cách **dán đúng 1 đoạn văn dưới đây**, rồi làm theo từng bước AI chỉ.
 
-### 1) Thẻ Thiên Cơ — trả lẻ, dùng tới đâu trả tới đó
-| Gói | Giá | Số Thẻ | Đổi được gì |
-|---|---|---|---|
-| Thẻ 10 | **49.000đ** | 10 Thẻ | 1 câu hỏi Thầy Tư Vấn = 1 Thẻ · kiểm tra giờ sinh = 2 Thẻ · mở 1 chuyên đề = 3 Thẻ |
-| Thẻ 25 | **99.000đ** | 25 Thẻ | (tiết kiệm hơn) |
-| Thẻ 60 | **199.000đ** | 60 Thẻ | (tiết kiệm nhất) |
+> 💡 Mẹo: AI chỉ hỏi thêm vài câu (bạn dùng điện thoại gì, máy gì) — cứ trả lời đúng tình huống của mình là xong.
 
-### 2) Bản Đồ Vận Mệnh Toàn Diện — gói chính
-**399.000đ / năm** — mở trọn bộ:
-- ✅ Trọn **13 Chuyên Đề 5 Khối**
-- ✅ **17 biểu đồ tương tác**
-- ✅ **Cẩm Nang Hàng Ngày** đầy đủ + **SWOT 365 ngày**
-- ✅ Tải **báo cáo PDF 5 Khối**
-- 🎁 **Tặng kèm 30 Thẻ Thiên Cơ**
+### 📱 Prompt 1 — Cài lên điện thoại (dán đoạn này cho AI)
 
-### 3) Combo Kép (Tử Vi + Thiên Cơ Sách 2027)
-**Giá vùng Thiên Cơ Sách hiện hành + 299.000đ** — vừa có lá số Tử Vi, vừa có sách dự báo vĩ mô cả năm.
+```
+Tôi không rành máy tính. Hãy hướng dẫn tôi thêm ứng dụng web "Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa" vào màn hình chính điện thoại.
+Đây là app dạng PWA, không cần App Store / CH Play.
+Tôi dùng [iPhone / Android — bạn điền 1 loại].
+Link app: https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/
+Hãy chỉ tôi từng bước một, dùng từ đơn giản, đừng dùng thuật ngữ khó.
+```
 
-### 4) Thiên Cơ Sách VIP
-**3.500.000đ / năm** (giá giữ nguyên) — 🎁 **tặng kèm miễn phí 100% gói Bản Đồ Vận Mệnh Toàn Diện**.
+### 💻 Prompt 2 — Mở trên máy tính (Windows/macOS)
+
+```
+Tôi không rành máy tính. Hãy giúp tôi mở và dùng một ứng dụng web tử vi miễn phí trên máy tính của tôi.
+Link app: https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/
+Chỉ cần hướng dẫn tôi mở bằng trình duyệt (Chrome/Edge) là được. Giải thích thật đơn giản.
+```
+
+### 🛠️ Prompt 3 — Chạy ngay trên máy của mình (không cần mạng)
+
+```
+Tôi muốn chạy một app web tử vi miễn phí ngay trên máy tính của tôi.
+Mã nguồn ở GitHub: https://github.com/TCS-PLATFORM-OFFICIAL/TCS-COMMUNITY (thư mục tcs-tuvi-free/frontend-lite).
+Hãy hướng dẫn tôi tải repo về và mở file index.html bằng trình duyệt, từng bước đơn giản.
+```
+
+> 📌 Khi repo được bật **GitHub Pages**, link chính thức sẽ là:
+> `https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/`
+> — bạn chỉ cần gửi link này cho người khác là họ dùng được ngay.
 
 ---
 
-## 🆚 So sánh nhanh: Miễn phí vs Trả phí
+## 🆚 Bản Miễn Phí vs Bản Đầy Đủ (trên TCS-PLATFORM)
 
-| Tính năng | Miễn phí | Trả phí |
+| Tính năng | Miễn Phí | Đầy Đủ |
 |---|---|---|
-| Lá số 12 cung + 14 chính tinh + Đại vận 10 năm | ✅ | ✅ |
-| Lịch âm dương + tiết khí | ✅ | ✅ |
-| Tóm tắt 1 phút (Mệnh–Thân) | ✅ | ✅ |
-| Biểu đồ Nhịp 4 trục | ✅ (cơ bản) | ✅ (đầy đủ 17 biểu đồ tương tác) |
-| 13 Chuyên Đề 5 Khối + SWOT | 🔒 | ✅ |
-| Cẩm Nang Hàng Ngày + Thầy Tư Vấn Tiểu Ất | 🔒 | ✅ |
-| Kiểm tra nghi vấn giờ sinh | 🔒 | ✅ |
-| Giao thoa Thiên Cơ Sách 2027 (vĩ mô) | 🔒 | ✅ |
-| Xuất báo cáo PDF 5 Khối | 🔒 | ✅ |
+| Lá số 12 cung + sao chính/phụ | ✅ | ✅ |
+| Đại vận 10 năm | ✅ | ✅ |
+| Lịch âm dương + ghi chú + nhật ký | ✅ | ✅ |
+| Cẩm Nang Hàng Ngày (nhật hạn, SWOT, hoạch định, toàn cảnh) | ✅ | ✅ |
+| Tóm tắt Mệnh–Thân + Nhịp 4 trục | ✅ | ✅ |
+| **13 Chuyên Đề 5 Khối** (Sự nghiệp, Tài bạch, Hôn nhân, Sức khỏe…) | 🔒 | ✅ |
+| **17 biểu đồ tương tác** | 🔒 | ✅ |
+| **Tứ Hóa Đại Vận · Lưu niên · Nguyệt vận** | 🔒 | ✅ |
+| **Thầy Tư Vấn Tiểu Ất** (hỏi đáp theo lá số) | 🔒 | ✅ |
+| **Giao thoa Thiên Cơ Sách 2027** (cá nhân + vĩ mô) | 🔒 | ✅ |
+| **Xuất báo cáo PDF** đóng dấu thương hiệu | 🔒 | ✅ |
+| **Kiểm tra nghi vấn giờ sinh** (3 lá số) | 🔒 | ✅ |
+
+**Muốn xem chuyên sâu?** Bấm nút **"Mở khóa trên TCS-PLATFORM"** trong app — app tự đưa bạn sang [thaiatkimhoa.net](https://thaiatkimhoa.net) với sẵn thông tin sinh của bạn (không cần nhập lại).
+
+---
+
+## 🏛️ Khám phá thêm hệ sinh thái TCS-PLATFORM
+
+Bên cạnh Tử Vi, TCS-PLATFORM còn có:
+
+- 🌏 **Thiên Cơ Sách 2027** — nhìn trước 9 vùng kinh tế × 12 giai đoạn trong năm.
+- 📈 **Thần Tài** — bản tin thị trường mỗi sáng, chỉ số TCI, cảnh báo rủi ro vĩ mô cho người quan tâm tài chính.
+- 🤖 **AI Quân Sư 2027** — trợ lý AI hỏi đáp tài chính, địa chính trị.
+- 🎓 **Học viện** — khóa học đọc thị trường, vĩ mô cho người mới bắt đầu.
+
+Tất cả cùng chung một "bản đồ": **hiểu nhịp cá nhân (Tử Vi) + nắm thời thế (Thiên Cơ Sách) + theo dõi thị trường (Thần Tài)**.
+
+---
+
+## 📞 Liên hệ trực tiếp
+
+| Kênh | Thông tin |
+|---|---|
+| 📱 Điện thoại / Zalo | **0906 886 209** |
+| 🌐 Website | [www.thaiatkimhoa.net](https://thaiatkimhoa.net) |
+| 💬 Nhóm Zalo | [zalo.me/g/uevqpg360](https://zalo.me/g/uevqpg360) |
+| 👥 Nhóm Facebook | [facebook.com/groups/1513616293167036](https://www.facebook.com/groups/1513616293167036) |
 
 ---
 
 ## 🔒 Bảo mật & quyền riêng tư
 
-- App **không lưu** ngày/giờ sinh của bạn — phép tính chạy trên máy chủ TCS-PLATFORM rồi trả kết quả về ngay.
-- Kho mã nguồn công khai này **chỉ chứa giao diện**; toàn bộ **thuật toán lõi** nằm trên máy chủ riêng, không công khai.
-- Bản miễn phí **không thu thập** họ tên, số điện thoại hay email.
+- Ứng dụng **không lưu** ngày/giờ sinh của bạn — phép tính an sao chạy trên máy chủ của TCS-PLATFORM, kết quả trả về ngay.
+- Mã nguồn kho này chỉ chứa **giao diện**; toàn bộ **thuật toán lõi** nằm trên máy chủ riêng, không công khai.
+- Không thu thập họ tên, số điện thoại, email trong bản miễn phí.
 
 ## ⚖️ Giấy phép
 
-Phần giao diện (UI) được phát hành theo **MIT License** (xem [LICENSE](LICENSE)). Thương hiệu **"Thái Ất Kim Hoa"**, **"TCS-PLATFORM"**, **"Thiên Cơ Sách"** thuộc về TCS-PLATFORM.
+Phần giao diện (UI) được phát hành theo **MIT License**. Thương hiệu "Thái Ất Kim Hoa", "TCS-PLATFORM", "Thiên Cơ Sách" thuộc về TCS-PLATFORM.
 
 ---
 
-*Nội dung mang tính tham khảo về nhịp điệu cá nhân — không phải lời khuyên đầu tư, y tế hay pháp lý.*
+*Nội dung mang tính tham khảo về nhịp điệu cá nhân, không phải lời khuyên đầu tư, y tế hay pháp lý.*

@@ -13,7 +13,7 @@
     body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--giay); color:#292524; line-height:1.6; }
     .wrap { max-width: 640px; margin: 0 auto; padding: 16px; }
     header { text-align:center; margin-bottom:16px; }
-    header h1 { font-family: Georgia, serif; color: var(--son); font-size:1.35rem; }
+    header h1 { font-family: "Segoe UI", Tahoma, Arial, sans-serif; font-weight:700; color: var(--son); font-size:1.35rem; }
     header p { color:#78716c; font-size:.85rem; margin-top:4px; }
     .card { background: var(--giay2); border:1px solid #e7e5e4; border-radius:16px; padding:16px; box-shadow:0 8px 24px rgba(122,35,33,.06); margin-bottom:14px; }
     .kicker { font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--kim); font-weight:700; margin-bottom:8px; }
@@ -38,13 +38,58 @@
     th { color:var(--son); font-size:.7rem; text-transform:uppercase; letter-spacing:.05em; }
     footer { text-align:center; color:#a8a29e; font-size:.72rem; margin:16px 0; }
     .watermark { text-align:center; color:var(--kim); font-size:.72rem; margin-top:8px; }
+    .swotgrid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:6px; }
+    .swot { border-radius:10px; padding:8px 10px; font-size:.75rem; }
+    .swot b { display:block; font-size:.66rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px; }
+    .swot ul { margin:0; padding-left:14px; }
+    .swot.s { background:#ECFDF5; border:1px solid #A7F3D0; }
+    .swot.w { background:#FFF1F2; border:1px solid #FECDD3; }
+    .swot.o { background:#F0F9FF; border:1px solid #BAE6FD; }
+    .swot.t { background:#FFFBEB; border:1px solid #FDE68A; }
+    .muted { color:#a8a29e; font-size:.7rem; }
+    .hd { font-size:.82rem; margin-top:6px; }
+    .hd b { color:var(--son); }
+    .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; margin-top:8px; }
+    .cal .dow { text-align:center; font-size:.64rem; font-weight:700; color:var(--son); padding:2px 0; }
+    .cal .day { border:1px solid #e7e5e4; border-radius:8px; padding:5px 2px; text-align:center; cursor:pointer; font-size:.74rem; background:#fff; }
+    .cal .day .al { font-size:.6rem; color:#a8a29e; display:block; }
+    .cal .day.sel { background:var(--son); color:#FDE68A; }
+    .cal .day.sel .al { color:#FDE68A; }
+    .note-box textarea, .journal-box textarea { width:100%; min-height:64px; border:1px solid #d6d3d1; border-radius:10px; padding:8px; font-size:.85rem; margin-top:6px; font-family:inherit; }
+    .laso { display:grid; grid-template-columns:repeat(4,1fr); gap:4px; margin-top:8px; }
+    .laso .cell { border:1px solid #e7e5e4; border-radius:8px; padding:6px 3px; text-align:center; min-height:76px; background:#fff; }
+    .laso .cell.menh { border-color:var(--son); border-width:2px; background:#FDF6E3; }
+    .laso .cell.empty { border:none; background:transparent; min-height:0; }
+    .laso .cname { font-size:.7rem; font-weight:700; color:var(--son); }
+    .laso .czhi { font-size:.6rem; color:#a8a29e; }
+    .laso .sao { font-size:.64rem; font-weight:600; color:#0D9488; margin-top:3px; line-height:1.25; }
+    .laso .sao-phu { font-size:.58rem; color:#78716c; margin-top:3px; line-height:1.25; }
+    .laso .tt { grid-column:span 2; grid-row:span 2; border:1px solid var(--kim); border-radius:10px; background:#FBF8F2; padding:10px; font-size:.7rem; line-height:1.7; }
+    .laso .tt b { color:var(--son); }
+    .brand { font-family:"Segoe UI", Tahoma, Arial, sans-serif; font-weight:800; font-size:1.15rem; letter-spacing:.14em; color:var(--son); text-align:center; }
+    .brand-sub { font-size:.68rem; color:var(--kim); text-transform:uppercase; letter-spacing:.2em; text-align:center; margin-top:3px; font-weight:700; }
+    .slogan { margin:12px auto 2px; text-align:center; font-family:"Times New Roman", Georgia, serif; color:var(--son); font-size:.92rem; line-height:1.55; }
+    .slogan .sep { color:var(--kim); }
+    .chao { text-align:center; font-size:.8rem; color:#57534e; margin-top:8px; font-style:italic; }
+    .contact { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:10px 0 4px; }
+    .contact a { font-size:.74rem; color:var(--son); text-decoration:none; border:1px solid var(--son); border-radius:999px; padding:5px 12px; background:#fff; font-weight:600; }
+    .contact a:hover { background:var(--son); color:#FDE68A; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
+      <div class="brand">TCS-PLATFORM</div>
+      <div class="brand-sub">Thiên Cơ Sách · Thái Ất Kim Hoa</div>
+      <div class="slogan">
+        Tử Vi tinh môn hiện<br>
+        Lộc Mã Tam kỳ xuất<br>
+        Đắc thiên địa nhân hợp<br>
+        Phú quý mãn môn khai
+      </div>
+      <p class="chao" id="chao">TCS-PLATFORM xin chào anh/chị — chúc anh/chị một ngày mới tràn đầy năng lượng, tình yêu và sự may mắn!</p>
       <h1>🔮 Phần Mềm Tử Vi Miễn Phí</h1>
-      <p>Thái Ất Kim Hoa · Lập lá số 12 cung — siêu nhẹ, không cần cài đặt</p>
+      <p>Lập lá số 12 cung — siêu nhẹ, không cần cài đặt</p>
     </header>
 
     <div class="card">
@@ -72,6 +117,18 @@
       <div class="card">
         <div class="kicker">Lịch âm dương hôm nay</div>
         <div id="lich"></div>
+        <div id="lich-thang"></div>
+        <div class="note-box" id="note-box" style="display:none">
+          <label>Ghi chú cho ngày <b id="note-date"></b></label>
+          <textarea id="note-text"></textarea>
+          <button class="cta" id="save-note" type="button">Lưu ghi chú</button>
+        </div>
+      </div>
+
+      <div class="card journal-box" id="journal" style="display:none">
+        <div class="kicker">Nhật ký cuối ngày</div>
+        <textarea id="journal-text" placeholder="Hôm nay điều gì xảy ra đúng / khác so với dự báo?"></textarea>
+        <button class="cta" id="save-journal" type="button">Lưu nhật ký</button>
       </div>
 
       <div class="card">
@@ -82,6 +139,23 @@
       <div class="card">
         <div class="kicker">Tóm tắt 1 phút — Mệnh & Thân</div>
         <div id="tomtat"></div>
+      </div>
+
+      <div class="card" id="camnang" style="display:none">
+        <div class="kicker">📅 Cẩm Nang Hàng Ngày</div>
+        <div id="cn-lich" style="font-size:.82rem"></div>
+        <div id="cn-nhathan" class="muted" style="margin-top:4px"></div>
+        <div class="hd" id="cn-4hoa"></div>
+        <div class="hd" id="cn-chot" style="border-left:3px solid var(--kim); padding-left:8px; margin-top:8px"></div>
+        <div class="swotgrid" id="cn-swot"></div>
+        <div class="hd" id="cn-hd"></div>
+        <div id="cn-hoach"></div>
+        <div style="margin-top:10px">
+          <div class="kicker">Luận 12 cung hôm nay</div>
+          <div id="cn-12cung"></div>
+        </div>
+        <div id="cn-toancanh"></div>
+        <div class="hd" id="cn-vimo"></div>
       </div>
 
       <div class="card">
@@ -97,12 +171,21 @@
       <div class="lock"><b>🔒 Xuất báo cáo PDF 5 Khối</b><div>Bản báo cáo đầy đủ, đóng dấu thương hiệu.</div><a id="lk-pdf" href="#">Mở khóa trên TCS-PLATFORM</a></div>
     </div>
 
-    <footer>Nội dung mang tính tham khảo — không phải lời khuyên đầu tư, y tế hay pháp lý.</footer>
+    <footer>
+      <div class="contact">
+        <a href="tel:0906886209">📞 0906 886 209</a>
+        <a href="https://thaiatkimhoa.net" target="_blank" rel="noopener">🌐 thaiatkimhoa.net</a>
+        <a href="https://zalo.me/g/uevqpg360" target="_blank" rel="noopener">💬 Zalo</a>
+        <a href="https://www.facebook.com/groups/1513616293167036" target="_blank" rel="noopener">👥 Facebook</a>
+      </div>
+      <div>Nội dung mang tính tham khảo — không phải lời khuyên đầu tư, y tế hay pháp lý.</div>
+    </footer>
     <div class="watermark">thaiatkimhoa.net · Thiên Cơ Sách</div>
   </div>
 
   <script>
     const API = 'https://tcs-backend-ytu6.onrender.com/api/tuvi/lite-preview';
+    const CAMNANG_API = 'https://tcs-backend-ytu6.onrender.com/api/tuvi/cam-nang-ngay';
     const UPGRADE = 'https://thaiatkimhoa.net/dinh-huong-ca-nhan';
     let current = null;
 
@@ -124,6 +207,37 @@
       return UPGRADE + '?' + p.toString();
     }
 
+    const CUNG_POS = {
+      'Tý':[3,2],'Sửu':[3,1],'Dần':[3,0],'Mão':[2,0],'Thìn':[1,0],'Tị':[0,0],
+      'Ngọ':[0,1],'Mùi':[0,2],'Thân':[0,3],'Dậu':[1,3],'Tuất':[2,3],'Hợi':[3,3]
+    };
+
+    function renderLaSo(ls) {
+      const grid = new Array(16).fill(null);
+      const byChi = ls.cung_by_chi || {};
+      const chinh = ls.chinh_tinh || {};
+      const phu = ls.stars || {};
+      for (const [chi, pos] of Object.entries(CUNG_POS)) {
+        grid[pos[0] * 4 + pos[1]] = { chi, ten: byChi[chi] || '', chinh: chinh[chi] || [], phu: phu[chi] || [] };
+      }
+      let html = '<div class="laso">';
+      for (let i = 0; i < 16; i++) {
+        if (i === 5) {
+          html += `<div class="tt">Mệnh <b>${esc(ls.menh_chi || '—')}</b> · Thân <b>${esc(ls.than_chi || '—')}</b><br>Cục <b>${esc(ls.cuc || '—')}</b><br>Chủ Mệnh <b>${esc(ls.chu_menh || '—')}</b><br>Chủ Thân <b>${esc(ls.chu_than || '—')}</b></div>`;
+          continue;
+        }
+        if (i === 6 || i === 9 || i === 10) continue; // bị ô hồ sơ chiếm
+        const cell = grid[i];
+        if (!cell) { html += '<div class="cell empty"></div>'; continue; }
+        const menh = (ls.menh_chi === cell.chi) ? ' menh' : '';
+        html += `<div class="cell${menh}"><div class="cname">${esc(cell.ten)}</div><div class="czhi">${esc(cell.chi)}</div>` +
+          `<div class="sao">${esc((cell.chinh || []).join(' '))}</div>` +
+          `<div class="sao-phu">${esc((cell.phu || []).join(' '))}</div></div>`;
+      }
+      html += '</div>';
+      return html;
+    }
+
     function render(d) {
       current = d;
       $('result').style.display = 'block';
@@ -131,13 +245,7 @@
       $('lich').innerHTML = esc(`${l.duong_lich} · ${l.am_lich} · ${l.can_chi_ngay} · Tiết ${l.tiet_khi}`);
 
       const ls = d.la_so || {};
-      const byChi = ls.cung_by_chi || {};
-      let cungHtml = '<table><thead><tr><th>Cung</th><th>Địa chi</th><th>Sao chính</th></tr></thead><tbody>';
-      for (const [chi, ten] of Object.entries(byChi)) {
-        const chinh = (ls.chinh_tinh || {})[chi] || [];
-        cungHtml += `<tr><td>${esc(ten)}</td><td>${esc(chi)}</td><td>${esc(chinh.join(', '))}</td></tr>`;
-      }
-      cungHtml += '</tbody></table>';
+      let cungHtml = renderLaSo(ls);
       cungHtml += `<div class="kicker" style="margin-top:10px">Đại vận 10 năm</div>`;
       cungHtml += '<table><thead><tr><th>Từ tuổi</th><th>Đến tuổi</th><th>Cung</th></tr></thead><tbody>';
       for (const dv of (ls.dai_van || [])) {
@@ -165,6 +273,138 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    function renderCamNang(cn) {
+      if (!cn || cn.detail) return;
+      currentCamNang = cn;
+      $('camnang').style.display = 'block';
+      const l = cn.lich || {};
+      $('cn-lich').textContent = `${l.duong_lich || ''} · ${l.am_lich || ''} · ${l.can_chi_ngay || ''} · Tiết ${l.tiet_khi || ''}`;
+      const nh = cn.nhat_han || {};
+      $('cn-nhathan').textContent = `Nhật hạn: ${nh.chi || ''} · ${nh.cung || ''} (${nh.nhan || ''}) — ${nh.chu_de || ''}`;
+
+      // Lưu Tứ Hóa ngày
+      const t4 = (cn.tu_hoa_ngay || []).map((h) => `${esc(h.sao)} ${esc(h.hoa)} → cung ${esc(h.cung_ngay)}`).join(' · ');
+      $('cn-4hoa').innerHTML = t4 ? `<p><b>Lưu Tứ Hóa ngày:</b> ${t4}</p>` : '';
+
+      // Đoạn chốt hạ
+      $('cn-chot').innerHTML = cn.doan_chot_ha ? `<p>${esc(cn.doan_chot_ha)}</p>` : '';
+
+      const sw = cn.swot_ngay || {};
+      const swotBox = (t, items, cls) =>
+        `<div class="swot ${cls}"><b>${t}</b><ul>${(items || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
+      $('cn-swot').innerHTML = swotBox('Điểm mạnh', sw.S, 's') + swotBox('Điểm yếu', sw.W, 'w') +
+                              swotBox('Cơ hội', sw.O, 'o') + swotBox('Rủi ro', sw.T, 't');
+
+      const hd = cn.hanh_dong || {};
+      $('cn-hd').innerHTML =
+        `<p><b>Nên:</b> ${esc((hd.nen_lam || []).join(' · '))}</p>` +
+        `<p><b>Tránh:</b> ${esc((hd.nen_tranh || []).join(' · '))}</p>`;
+
+      // Hoạch định tổng hợp (K4)
+      const k4 = cn.hoach_dinh_ngay;
+      $('cn-hoach').innerHTML = k4
+        ? `<div class="kicker" style="margin-top:12px">Hoạch định hôm nay</div>` +
+          `<p style="font-size:.82rem;font-weight:600;color:var(--son)">${esc(k4.tong_ket || '')}</p>` +
+          `<p class="hd"><b>Nên:</b> ${esc((k4.nen || []).join(' · '))}</p>` +
+          `<p class="hd"><b>Tránh:</b> ${esc((k4.tranh || []).join(' · '))}</p>` +
+          `<p class="hd"><b>Để ý:</b> ${esc((k4.de_y || []).join(' · '))}</p>`
+        : '';
+
+      let cungHtml = '<table><thead><tr><th>Cung</th><th>Luận giải hôm nay</th></tr></thead><tbody>';
+      for (const c of (cn.bang_12_cung_ngay || [])) {
+        const star = (c.chinh_tinh || []).join(', ');
+        cungHtml += `<tr><td style="vertical-align:top"><b>${esc(c.cung)}</b> (${esc(c.chi)})` +
+          (star ? `<br><span class="muted">${esc(star)}</span>` : '') + `</td>` +
+          `<td>${esc(c.luan || '')}</td></tr>`;
+      }
+      cungHtml += '</tbody></table>';
+      $('cn-12cung').innerHTML = cungHtml;
+
+      // Toàn cảnh TCS hôm nay (Nhật báo · TCI · Macro)
+      const tc = cn.toan_canh;
+      if (tc && tc.san_sang) {
+        let html = '<div class="kicker" style="margin-top:12px">Toàn cảnh TCS hôm nay</div>';
+        for (const k of (tc.khoi || [])) {
+          if (k.ma === 'la_so_mau') continue;
+          html += `<div style="margin-top:8px"><b>${esc(k.tieu_de)}</b>`;
+          if (k.diem_tin) html += `<div style="font-size:.8rem;margin-top:2px">${esc(k.diem_tin)}</div>`;
+          if (k.tom_tat) html += `<div style="font-size:.8rem;margin-top:2px">${esc(k.tom_tat)}</div>`;
+          if (k.tinh_hinh) html += `<div style="font-size:.8rem;margin-top:2px">Mức rủi ro: <b>${esc(k.tinh_hinh)}</b></div>`;
+          if (k.su_kien_gan) html += `<div style="font-size:.8rem;margin-top:2px">Sự kiện gần: ${esc(k.su_kien_gan)}</div>`;
+          if (k.nen_lam) html += `<div style="font-size:.8rem;margin-top:2px">${esc(k.nen_lam)}</div>`;
+          if (k.link) html += ` <a href="${esc('https://thaiatkimhoa.net' + k.link)}" target="_blank" rel="noopener" style="color:var(--son);font-size:.78rem;font-weight:700">Xem đầy đủ →</a>`;
+          html += '</div>';
+        }
+        $('cn-toancanh').innerHTML = html;
+      } else {
+        $('cn-toancanh').innerHTML = '';
+      }
+
+      // Vĩ mô rút gọn
+      const vm = (cn.vi_mo || []).map((v) => `${esc(v.nhom)}: ${esc(v.y)}`).join(' · ');
+      $('cn-vimo').innerHTML = vm ? `<p><b>Vĩ mô:</b> ${vm}</p>` : '';
+
+      renderLichThang(cn.lich_thang || [], cn.ngay_xem || '');
+    }
+
+    const CN_NOTES = 'tuvi_free_notes';
+    const CN_JOURNAL = 'tuvi_free_journal';
+    let cnYear = 0, cnMonth = 0, selDay = '';
+
+    function loadStore(key) { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {}; } }
+    function saveStore(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* bỏ qua */ } }
+    function noteKey(d) { return `${cnYear}-${String(cnMonth).padStart(2, '0')}-${String(d).padStart(2, '0')}`; }
+
+    function renderLichThang(lt, ngayXem) {
+      const box = $('lich-thang');
+      if (!lt || !lt.length) { box.innerHTML = ''; return; }
+      const parts = String(ngayXem || '').split('-');
+      cnYear = Number(parts[0]) || new Date().getFullYear();
+      cnMonth = Number(parts[1]) || (new Date().getMonth() + 1);
+      const firstDow = new Date(cnYear, cnMonth - 1, 1).getDay();
+      const dowNames = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+      const notes = loadStore(CN_NOTES);
+      let html = '<div class="cal">' + dowNames.map((d) => `<div class="dow">${d}</div>`).join('');
+      for (let i = 0; i < firstDow; i++) html += '<div></div>';
+      for (const d of lt) {
+        const duong = d.ngay_duong;
+        const am = d.ngay_am;
+        const hasNote = notes[noteKey(duong)] ? '·' : '';
+        html += `<div class="day" data-d="${duong}" title="${esc(d.can_chi_ngay || '')}">${duong}${hasNote}<span class="al">${am}${d.nhuận ? 'n' : ''}</span></div>`;
+      }
+      html += '</div>';
+      box.innerHTML = html;
+      box.querySelectorAll('.day').forEach((el) => {
+        el.addEventListener('click', () => {
+          selDay = el.getAttribute('data-d');
+          box.querySelectorAll('.day').forEach((x) => x.classList.remove('sel'));
+          el.classList.add('sel');
+          $('note-box').style.display = 'block';
+          $('note-date').textContent = `${selDay}/${cnMonth}/${cnYear}`;
+          $('note-text').value = notes[noteKey(selDay)] || '';
+        });
+      });
+      // Nhật ký cuối ngày
+      $('journal').style.display = 'block';
+      $('journal-text').value = loadStore(CN_JOURNAL)[ngayXem] || '';
+    }
+
+    $('save-note').addEventListener('click', () => {
+      if (!selDay) return;
+      const notes = loadStore(CN_NOTES);
+      notes[noteKey(selDay)] = $('note-text').value;
+      saveStore(CN_NOTES, notes);
+      renderLichThang((currentCamNang || {}).lich_thang || [], (currentCamNang || {}).ngay_xem || '');
+    });
+
+    $('save-journal').addEventListener('click', () => {
+      const j = loadStore(CN_JOURNAL);
+      j[(currentCamNang || {}).ngay_xem || ''] = $('journal-text').value;
+      saveStore(CN_JOURNAL, j);
+    });
+
+    let currentCamNang = null;
+
     async function go() {
       $('err').textContent = '';
       const btn = $('go');
@@ -188,6 +428,16 @@
         if (!res.ok) throw new Error(d.detail || 'Lỗi máy chủ');
         if (d.bi_gioi_han) { $('err').textContent = d.thong_bao || 'Quá lượt, thử lại sau.'; return; }
         render({ ...d, profile });
+        // Cẩm Nang Hàng Ngày (miễn phí) — gọi thêm, không chặn nếu lỗi.
+        try {
+          const res2 = await fetch(CAMNANG_API, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ profile })
+          });
+          const cn = await res2.json();
+          if (res2.ok) renderCamNang(cn);
+        } catch (e2) { /* bỏ qua — vẫn giữ phần lá số */ }
       } catch (e) {
         $('err').textContent = 'Không kết nối được máy chủ. Vui lòng thử lại.';
       } finally {
@@ -198,8 +448,20 @@
 
     $('go').addEventListener('click', go);
 
+    // Lời chào theo giới tính (anh / chị).
+    function updateChao() {
+      const x = $('g').value === 'Nữ' ? 'chị' : 'anh';
+      $('chao').textContent = `TCS-PLATFORM xin chào ${x} — chúc ${x} một ngày mới tràn đầy năng lượng, tình yêu và sự may mắn!`;
+    }
+    $('g').addEventListener('change', updateChao);
+    updateChao();
+
+    // Gỡ service worker cũ (cache-first từng khiến UI không cập nhật file mới).
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js').catch(() => {});
+      navigator.serviceWorker.getRegistrations().then((regs) => regs.forEach((r) => r.unregister()));
+    }
+    if (window.caches) {
+      caches.keys().then((ks) => ks.forEach((k) => caches.delete(k)));
     }
   </script>
 </body>
