@@ -219,14 +219,12 @@
         <div class="kicker">📅 Cẩm Nang Hàng Ngày</div>
         <div id="cn-lich" style="font-size:.82rem"></div>
         <div id="cn-nhathan" class="muted" style="margin-top:4px"></div>
-        <div class="hd" id="cn-4hoa"></div>
         <div class="hd" id="cn-chot" style="border-left:3px solid var(--kim); padding-left:8px; margin-top:8px"></div>
-        <div class="swotgrid" id="cn-swot"></div>
-        <div class="hd" id="cn-hd"></div>
-        <div id="cn-hoach"></div>
-        <div style="margin-top:10px">
-          <div class="kicker">Luận 12 cung hôm nay</div>
-          <div id="cn-12cung"></div>
+        <div class="hd" id="cn-dinhhuong"></div>
+        <div class="lock" style="margin-top:12px">
+          <b>🔒 Luận giải chuyên sâu hôm nay</b>
+          <div>Tứ Hóa theo từng cung · SWOT 4 ô · 3 nên/tránh · Hoạch định · Luận 12 cung chi tiết.</div>
+          <a id="lk-cn" href="#">Mở khóa trên TCS-PLATFORM →</a>
         </div>
         <div id="cn-toancanh"></div>
         <div class="hd" id="cn-vimo"></div>
@@ -356,43 +354,19 @@
       const nh = cn.nhat_han || {};
       $('cn-nhathan').textContent = `Nhật hạn: ${nh.chi || ''} · ${nh.cung || ''} (${nh.nhan || ''}) — ${nh.chu_de || ''}`;
 
-      // Lưu Tứ Hóa ngày
-      const t4 = (cn.tu_hoa_ngay || []).map((h) => `${esc(h.sao)} ${esc(h.hoa)} → cung ${esc(h.cung_ngay)}`).join(' · ');
-      $('cn-4hoa').innerHTML = t4 ? `<p><b>Lưu Tứ Hóa ngày:</b> ${t4}</p>` : '';
-
-      // Đoạn chốt hạ
+      // Đoạn chốt hạ (định hướng chung — free)
       $('cn-chot').innerHTML = cn.doan_chot_ha ? `<p>${esc(cn.doan_chot_ha)}</p>` : '';
 
+      // Tóm tắt định hướng: 1 điểm sáng + 1 lưu ý (phần chi tiết khóa sau paywall)
       const sw = cn.swot_ngay || {};
-      const swotBox = (t, items, cls) =>
-        `<div class="swot ${cls}"><b>${t}</b><ul>${(items || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
-      $('cn-swot').innerHTML = swotBox('Điểm mạnh', sw.S, 's') + swotBox('Điểm yếu', sw.W, 'w') +
-                              swotBox('Cơ hội', sw.O, 'o') + swotBox('Rủi ro', sw.T, 't');
+      const sang = (sw.S || [])[0];
+      const luuY = (sw.W || [])[0];
+      $('cn-dinhhuong').innerHTML =
+        (sang ? `<p>✨ <b>Điểm sáng:</b> ${esc(sang)}</p>` : '') +
+        (luuY ? `<p>⚠️ <b>Lưu ý:</b> ${esc(luuY)}</p>` : '');
 
-      const hd = cn.hanh_dong || {};
-      $('cn-hd').innerHTML =
-        `<p><b>Nên:</b> ${esc((hd.nen_lam || []).join(' · '))}</p>` +
-        `<p><b>Tránh:</b> ${esc((hd.nen_tranh || []).join(' · '))}</p>`;
-
-      // Hoạch định tổng hợp (K4)
-      const k4 = cn.hoach_dinh_ngay;
-      $('cn-hoach').innerHTML = k4
-        ? `<div class="kicker" style="margin-top:12px">Hoạch định hôm nay</div>` +
-          `<p style="font-size:.82rem;font-weight:600;color:var(--son)">${esc(k4.tong_ket || '')}</p>` +
-          `<p class="hd"><b>Nên:</b> ${esc((k4.nen || []).join(' · '))}</p>` +
-          `<p class="hd"><b>Tránh:</b> ${esc((k4.tranh || []).join(' · '))}</p>` +
-          `<p class="hd"><b>Để ý:</b> ${esc((k4.de_y || []).join(' · '))}</p>`
-        : '';
-
-      let cungHtml = '<table><thead><tr><th>Cung</th><th>Luận giải hôm nay</th></tr></thead><tbody>';
-      for (const c of (cn.bang_12_cung_ngay || [])) {
-        const star = (c.chinh_tinh || []).join(', ');
-        cungHtml += `<tr><td style="vertical-align:top"><b>${esc(c.cung)}</b> (${esc(c.chi)})` +
-          (star ? `<br><span class="muted">${esc(star)}</span>` : '') + `</td>` +
-          `<td>${esc(c.luan || '')}</td></tr>`;
-      }
-      cungHtml += '</tbody></table>';
-      $('cn-12cung').innerHTML = cungHtml;
+      // Nút khóa luận giải chi tiết → dẫn sang web chính (kèm sẵn thông tin sinh)
+      $('lk-cn').href = upgradeUrl();
 
       // Toàn cảnh TCS hôm nay (Nhật báo · TCI · Macro)
       const tc = cn.toan_canh;
