@@ -55,12 +55,20 @@ Bạn **không cần biết kỹ thuật**. Bạn có thể nhờ **AI miễn ph
 
 > 💡 Mẹo: AI chỉ hỏi thêm vài câu (bạn dùng điện thoại gì, máy gì) — cứ trả lời đúng tình huống của mình là xong.
 
-### 📱 Prompt 1 — Cài lên điện thoại (dán đoạn này cho AI)
+### 📱 Prompt 1A — Cài lên iPhone (dán đúng đoạn này cho AI)
 
 ```
-Tôi không rành máy tính. Hãy hướng dẫn tôi thêm ứng dụng web "Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa" vào màn hình chính điện thoại.
-Đây là app dạng PWA, không cần App Store / CH Play.
-Tôi dùng [iPhone / Android — bạn điền 1 loại].
+Tôi không rành máy tính. Hãy hướng dẫn tôi thêm ứng dụng web "Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa" vào màn hình chính iPhone của tôi.
+Đây là app dạng PWA, không cần App Store. Tôi dùng trình duyệt Safari.
+Link app: https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/
+Hãy chỉ tôi từng bước một, dùng từ đơn giản, đừng dùng thuật ngữ khó.
+```
+
+### 📱 Prompt 1B — Cài lên Android (dán đúng đoạn này cho AI)
+
+```
+Tôi không rành máy tính. Hãy hướng dẫn tôi thêm ứng dụng web "Phần Mềm Tử Vi Miễn Phí — Thái Ất Kim Hoa" vào màn hình chính điện thoại Android của tôi.
+Đây là app dạng PWA, không cần CH Play. Tôi dùng trình duyệt Chrome.
 Link app: https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/
 Hãy chỉ tôi từng bước một, dùng từ đơn giản, đừng dùng thuật ngữ khó.
 ```
@@ -73,17 +81,9 @@ Link app: https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/fr
 Chỉ cần hướng dẫn tôi mở bằng trình duyệt (Chrome/Edge) là được. Giải thích thật đơn giản.
 ```
 
-### 🛠️ Prompt 3 — Chạy ngay trên máy của mình (không cần mạng)
-
-```
-Tôi muốn chạy một app web tử vi miễn phí ngay trên máy tính của tôi.
-Mã nguồn ở GitHub: https://github.com/TCS-PLATFORM-OFFICIAL/TCS-COMMUNITY (thư mục tcs-tuvi-free/frontend-lite).
-Hãy hướng dẫn tôi tải repo về và mở file index.html bằng trình duyệt, từng bước đơn giản.
-```
-
-> 📌 Khi repo được bật **GitHub Pages**, link chính thức sẽ là:
+> 🔗 **Link chính thức (đã hoạt động):**
 > `https://tcs-platform-official.github.io/TCS-COMMUNITY/tcs-tuvi-free/frontend-lite/`
-> — bạn chỉ cần gửi link này cho người khác là họ dùng được ngay.
+> — bạn chỉ cần gửi link này cho người khác là họ dùng được ngay (cần có mạng vì phép tính chạy trên máy chủ TCS-PLATFORM).
 
 ---
 
@@ -94,8 +94,9 @@ Hãy hướng dẫn tôi tải repo về và mở file index.html bằng trình 
 | Lá số 12 cung + sao chính/phụ | ✅ | ✅ |
 | Đại vận 10 năm | ✅ | ✅ |
 | Lịch âm dương + ghi chú + nhật ký | ✅ | ✅ |
-| Cẩm Nang Hàng Ngày (nhật hạn, SWOT, hoạch định, toàn cảnh) | ✅ | ✅ |
+| Cẩm Nang Hàng Ngày (nhật hạn, SWOT ngày, hoạch định, toàn cảnh) | ✅ | ✅ |
 | Tóm tắt Mệnh–Thân + Nhịp 4 trục | ✅ | ✅ |
+| **Ma trận SWOT 2×2 chuyên sâu** (từng cung/chủ đề) | 🔒 | ✅ |
 | **13 Chuyên Đề 5 Khối** (Sự nghiệp, Tài bạch, Hôn nhân, Sức khỏe…) | 🔒 | ✅ |
 | **17 biểu đồ tương tác** | 🔒 | ✅ |
 | **Tứ Hóa Đại Vận · Lưu niên · Nguyệt vận** | 🔒 | ✅ |
@@ -134,9 +135,11 @@ Tất cả cùng chung một "bản đồ": **hiểu nhịp cá nhân (Tử Vi) 
 
 ## 🔒 Bảo mật & quyền riêng tư
 
-- Ứng dụng **không lưu** ngày/giờ sinh của bạn — phép tính an sao chạy trên máy chủ của TCS-PLATFORM, kết quả trả về ngay.
+- **Máy chủ TCS-PLATFORM không lưu trữ hồ sơ cá nhân của bạn** — phép tính an sao chạy tức thời trên máy chủ rồi trả kết quả, xong là bỏ.
+- **Trình duyệt trên thiết bị của bạn lưu cục bộ** ngày/giờ sinh, ghi chú và nhật ký (chỉ nằm trên máy/điện thoại của bạn) — nhờ vậy mỗi sáng mở app là thấy ngay Cẩm Nang của mình mà không cần nhập lại.
 - Mã nguồn kho này chỉ chứa **giao diện**; toàn bộ **thuật toán lõi** nằm trên máy chủ riêng, không công khai.
 - Không thu thập họ tên, số điện thoại, email trong bản miễn phí.
+- Endpoint lập lá số miễn phí có **giới hạn lượt dùng** để bảo vệ máy chủ khỏi bị lạm dụng.
 
 ## ⚖️ Giấy phép
 

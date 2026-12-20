@@ -107,7 +107,81 @@
         <div><label>Giới tính</label>
           <select id="g"><option value="Nam">Nam</option><option value="Nữ">Nữ</option></select>
         </div>
-        <div><label>Kinh độ nơi sinh</label><input id="lon" type="number" step="0.01" value="105.32" /></div>
+        <div><label>Nơi sinh (tự tính kinh độ)</label>
+          <select id="birth-place">
+            <optgroup label="Thành phố lớn">
+              <option value="106.70" selected>TP. Hồ Chí Minh</option>
+              <option value="105.85">Hà Nội</option>
+              <option value="108.21">Đà Nẵng</option>
+              <option value="106.68">Hải Phòng</option>
+              <option value="105.78">Cần Thơ</option>
+            </optgroup>
+            <optgroup label="Tỉnh thành (A – Z)">
+              <option value="105.43">An Giang</option>
+              <option value="107.08">Bà Rịa - Vũng Tàu</option>
+              <option value="106.20">Bắc Giang</option>
+              <option value="105.83">Bắc Kạn</option>
+              <option value="105.72">Bạc Liêu</option>
+              <option value="106.07">Bắc Ninh</option>
+              <option value="106.38">Bến Tre</option>
+              <option value="109.22">Bình Định</option>
+              <option value="106.65">Bình Dương</option>
+              <option value="106.90">Bình Phước</option>
+              <option value="108.10">Bình Thuận</option>
+              <option value="105.15">Cà Mau</option>
+              <option value="106.26">Cao Bằng</option>
+              <option value="108.04">Đắk Lắk</option>
+              <option value="107.69">Đắk Nông</option>
+              <option value="103.02">Điện Biên</option>
+              <option value="106.82">Đồng Nai</option>
+              <option value="105.63">Đồng Tháp</option>
+              <option value="108.00">Gia Lai</option>
+              <option value="104.98">Hà Giang</option>
+              <option value="105.91">Hà Nam</option>
+              <option value="105.90">Hà Tĩnh</option>
+              <option value="106.31">Hải Dương</option>
+              <option value="105.47">Hậu Giang</option>
+              <option value="105.34">Hòa Bình</option>
+              <option value="106.05">Hưng Yên</option>
+              <option value="109.19">Khánh Hòa</option>
+              <option value="105.08">Kiên Giang</option>
+              <option value="108.00">Kon Tum</option>
+              <option value="103.47">Lai Châu</option>
+              <option value="108.44">Lâm Đồng</option>
+              <option value="106.76">Lạng Sơn</option>
+              <option value="103.97">Lào Cai</option>
+              <option value="106.41">Long An</option>
+              <option value="106.17">Nam Định</option>
+              <option value="105.68">Nghệ An</option>
+              <option value="105.97">Ninh Bình</option>
+              <option value="108.99">Ninh Thuận</option>
+              <option value="105.40">Phú Thọ</option>
+              <option value="109.31">Phú Yên</option>
+              <option value="106.62">Quảng Bình</option>
+              <option value="108.48">Quảng Nam</option>
+              <option value="108.80">Quảng Ngãi</option>
+              <option value="107.07">Quảng Ninh</option>
+              <option value="107.10">Quảng Trị</option>
+              <option value="105.97">Sóc Trăng</option>
+              <option value="103.91">Sơn La</option>
+              <option value="106.10">Tây Ninh</option>
+              <option value="106.34">Thái Bình</option>
+              <option value="105.84">Thái Nguyên</option>
+              <option value="105.78">Thanh Hóa</option>
+              <option value="107.59">Thừa Thiên Huế</option>
+              <option value="106.36">Tiền Giang</option>
+              <option value="106.34">Trà Vinh</option>
+              <option value="105.21">Tuyên Quang</option>
+              <option value="105.97">Vĩnh Long</option>
+              <option value="105.60">Vĩnh Phúc</option>
+              <option value="104.87">Yên Bái</option>
+            </optgroup>
+            <optgroup label="Khác">
+              <option value="custom">Nước ngoài / Nhập tay kinh độ...</option>
+            </optgroup>
+          </select>
+          <input id="lon" type="number" step="0.01" min="-180" max="180" value="106.70" placeholder="Nhập kinh độ (VD: 106.70)" style="display:none; margin-top:8px;" />
+        </div>
       </div>
       <button class="cta" id="go">Lập lá số miễn phí</button>
       <div class="err" id="err"></div>
@@ -164,11 +238,11 @@
       </div>
 
       <div class="kicker">Tính năng chuyên sâu (bản đầy đủ)</div>
-      <div class="lock"><b>🔒 Ma trận SWOT 2×2</b><div>Điểm mạnh · yếu · cơ hội · rủi ro từng mảng cuộc sống.</div><a id="lk-swot" href="#">Mở khóa trên TCS-PLATFORM</a></div>
-      <div class="lock"><b>🔒 13 Chuyên Đề 5 Khối</b><div>Sự nghiệp · Tài bạch · Hôn nhân · Sức khỏe…</div><a id="lk-cd" href="#">Mở khóa trên TCS-PLATFORM</a></div>
-      <div class="lock"><b>🔒 Thầy Tư Vấn Tiểu Ất</b><div>Hỏi đáp trực tiếp theo lá số của bạn.</div><a id="lk-ai" href="#">Mở khóa trên TCS-PLATFORM</a></div>
-      <div class="lock"><b>🔒 Giao thoa Thiên Cơ Sách 2027</b><div>Kết hợp nhịp cá nhân với vĩ mô thị trường.</div><a id="lk-tcs" href="#">Mở khóa trên TCS-PLATFORM</a></div>
-      <div class="lock"><b>🔒 Xuất báo cáo PDF 5 Khối</b><div>Bản báo cáo đầy đủ, đóng dấu thương hiệu.</div><a id="lk-pdf" href="#">Mở khóa trên TCS-PLATFORM</a></div>
+      <div class="lock"><b>🔒 Ma trận SWOT 2×2</b><div>Điểm mạnh · yếu · cơ hội · rủi ro từng mảng cuộc sống.</div><a id="lk-swot" href="#">Xem SWOT của lá số này →</a></div>
+      <div class="lock"><b>🔒 13 Chuyên Đề 5 Khối</b><div>Sự nghiệp · Tài bạch · Hôn nhân · Sức khỏe…</div><a id="lk-cd" href="#">Xem 13 Chuyên Đề của lá số này →</a></div>
+      <div class="lock"><b>🔒 Thầy Tư Vấn Tiểu Ất</b><div>Hỏi đáp trực tiếp theo lá số của bạn.</div><a id="lk-ai" href="#">Hỏi Thầy Tiểu Ất ngay →</a></div>
+      <div class="lock"><b>🔒 Giao thoa Thiên Cơ Sách 2027</b><div>Kết hợp nhịp cá nhân với vĩ mô thị trường.</div><a id="lk-tcs" href="#">Xem Giao thoa Thiên Cơ Sách →</a></div>
+      <div class="lock"><b>🔒 Xuất báo cáo PDF 5 Khối</b><div>Bản báo cáo đầy đủ, đóng dấu thương hiệu.</div><a id="lk-pdf" href="#">Tải báo cáo PDF 5 Khối →</a></div>
     </div>
 
     <footer>
@@ -418,6 +492,7 @@
         calendar_type: 'duong_lich',
         view_year: 2026
       };
+      try { localStorage.setItem(PROFILE_KEY, JSON.stringify(profile)); } catch { /* bỏ qua */ }
       try {
         const res = await fetch(API, {
           method: 'POST',
@@ -455,6 +530,44 @@
     }
     $('g').addEventListener('change', updateChao);
     updateChao();
+
+    // Nhớ thông tin sinh trên MÁY người dùng (chỉ lưu cục bộ, KHÔNG gửi máy chủ lưu).
+    const PROFILE_KEY = 'tuvi_free_profile';
+    function loadProfile() {
+      try {
+        const p = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');
+        if (!p) return;
+        const bd = String(p.birth_date || '').split('-');
+        if (bd[2]) $('d').value = bd[2];
+        if (bd[1]) $('m').value = bd[1];
+        if (bd[0]) $('y').value = bd[0];
+        const bt = String(p.birth_time || '').split(':');
+        if (bt[0] && bt[0] !== '') $('h').value = bt[0];
+        if (bt[1] && bt[1] !== '') $('min').value = bt[1];
+        if (p.gender) $('g').value = p.gender;
+        if (p.longitude != null) {
+          $('lon').value = p.longitude;
+          const sel = $('birth-place');
+          const opt = Array.from(sel.options).find((o) => o.value === String(p.longitude));
+          if (opt) { sel.value = String(p.longitude); $('lon').style.display = 'none'; }
+          else { sel.value = 'custom'; $('lon').style.display = 'block'; }
+        }
+        updateChao();
+      } catch { /* bỏ qua */ }
+    }
+    loadProfile();
+
+    // Chọn nơi sinh → tự điền kinh độ (ẩn ô nhập tay, chỉ hiện khi chọn "Nước ngoài").
+    $('birth-place').addEventListener('change', (e) => {
+      if (e.target.value === 'custom') {
+        $('lon').style.display = 'block';
+        $('lon').value = '';
+        $('lon').focus();
+      } else {
+        $('lon').style.display = 'none';
+        $('lon').value = e.target.value;
+      }
+    });
 
     // Gỡ service worker cũ (cache-first từng khiến UI không cập nhật file mới).
     if ('serviceWorker' in navigator) {
