@@ -30,6 +30,11 @@
     .lock { border:1px dashed var(--kim); background:#FBF8F2; border-radius:14px; padding:12px; text-align:center; margin-bottom:10px; }
     .lock b { color:var(--son); }
     .lock a { display:inline-block; margin-top:8px; padding:8px 14px; border-radius:10px; background:linear-gradient(90deg,#8B2624,#6E1C1A); color:#FDE68A; text-decoration:none; font-size:.82rem; font-weight:700; }
+    .trial { border-radius:14px; padding:12px 14px; margin-bottom:14px; font-size:.78rem; line-height:1.55; }
+    .trial.on { background:#ECFDF5; border:1px solid #A7F3D0; color:#065F46; }
+    .trial.off { background:#FEF2F2; border:1px solid #FECACA; color:#991B1B; }
+    .trial b { display:block; font-size:.9rem; margin-bottom:3px; }
+    .trial a { display:inline-block; margin-top:8px; padding:7px 12px; border-radius:10px; background:linear-gradient(90deg,#8B2624,#6E1C1A); color:#FDE68A; text-decoration:none; font-size:.78rem; font-weight:700; }
     .axis { display:flex; align-items:center; gap:8px; font-size:.75rem; margin:4px 0; }
     .bar { height:8px; border-radius:999px; background:#e7e5e4; flex:1; overflow:hidden; }
     .bar i { display:block; height:100%; border-radius:999px; background:#0D9488; }
@@ -91,6 +96,8 @@
       <h1>🔮 Phần Mềm Tử Vi Miễn Phí</h1>
       <p>Lập lá số 12 cung — siêu nhẹ, không cần cài đặt</p>
     </header>
+
+    <div id="trial-bar" class="trial" style="display:none"></div>
 
     <div class="card">
       <div class="kicker">Nhập thông tin sinh</div>
@@ -221,7 +228,8 @@
         <div id="cn-nhathan" class="muted" style="margin-top:4px"></div>
         <div class="hd" id="cn-chot" style="border-left:3px solid var(--kim); padding-left:8px; margin-top:8px"></div>
         <div class="hd" id="cn-dinhhuong"></div>
-        <div class="lock" style="margin-top:12px">
+        <div id="cn-full" style="display:none"></div>
+        <div class="lock" id="cn-lock" style="margin-top:12px">
           <b>🔒 Luận giải chuyên sâu hôm nay</b>
           <div>Tứ Hóa theo từng cung · SWOT 4 ô · 3 nên/tránh · Hoạch định · Luận 12 cung chi tiết.</div>
           <a id="lk-cn" href="#">Mở khóa trên TCS-PLATFORM →</a>
@@ -277,6 +285,128 @@
         source: 'github_free_app'
       });
       return UPGRADE + '?' + p.toString();
+    }
+
+    // ── Trải nghiệm đầy đủ 9 ngày (Owner chốt 22/12/2026) ────────────────────
+    // Lần đầu dùng app, mở TRỌN Cẩm Nang Hàng Ngày trong 9 ngày để khách thấy
+    // trong đó có gì; hết hạn tự đóng lại như bản miễn phí rút gọn hiện tại.
+    const TRIAL_DAYS = 9;
+    const TRIAL_KEY = 'tuvi_free_trial_start';
+    const DAY_MS = 86400000;
+    let trialMem = 0; // dự phòng khi trình duyệt chặn localStorage
+
+    function trialStart() {
+      try { return Number(localStorage.getItem(TRIAL_KEY) || 0) || trialMem; } catch { return trialMem; }
+    }
+    function trialBatDau() {
+      if (trialStart()) return trialStart();
+      trialMem = Date.now();
+      try { localStorage.setItem(TRIAL_KEY, String(trialMem)); } catch { /* chỉ nhớ trong phiên */ }
+      return trialMem;
+    }
+    function trialConNgay() {
+      const t0 = trialStart();
+      if (!t0) return 0;
+      const con = t0 + TRIAL_DAYS * DAY_MS - Date.now();
+      return con > 0 ? Math.ceil(con / DAY_MS) : 0;
+    }
+
+    function renderTrialBar() {
+      const bar = $('trial-bar');
+      if (!trialStart()) { bar.style.display = 'none'; return; }
+      bar.style.display = 'block';
+      const con = trialConNgay();
+      if (con > 0) {
+        bar.className = 'trial on';
+        bar.innerHTML =
+          `<b>🎁 Bản trải nghiệm đầy đủ — còn ${con} ngày</b>` +
+          `<div>Trong ${TRIAL_DAYS} ngày đầu, bạn xem TRỌN Cẩm Nang Hàng Ngày: Tứ Hóa, SWOT 4 ô, 3 việc nên làm / nên tránh, luận 12 cung, hoạch định hôm nay.</div>` +
+          `<a href="${esc(UPGRADE)}" target="_blank" rel="noopener">Đăng ký TCS-PLATFORM để giữ đầy đủ →</a>`;
+      } else {
+        bar.className = 'trial off';
+        bar.innerHTML =
+          `<b>⏳ Đã hết ${TRIAL_DAYS} ngày trải nghiệm</b>` +
+          `<div>Bản miễn phí nay chỉ hiện tóm tắt. Đăng ký TCS-PLATFORM để xem đầy đủ Cẩm Nang + 13 chuyên đề.</div>` +
+          `<a href="${esc(UPGRADE)}" target="_blank" rel="noopener">Đăng ký / nâng cấp →</a>`;
+      }
+    }
+
+    function renderCamNangFull(cn) {
+      const box = $('cn-full');
+      const nhNoi = cn.nhat_han_noi_tai || {};
+      const sw = cn.swot_ngay || {};
+      const hd = cn.hanh_dong || {};
+      const khd = cn.hoach_dinh_ngay;
+      let h = '';
+
+      if (nhNoi.cung) {
+        h += `<div class="hd"><b>${esc(nhNoi.nhan || 'Nội tại bên trong')}:</b> nhật hạn tại cung ` +
+          `<b>${esc(nhNoi.cung)}</b> (${esc(nhNoi.chi || '')}) — ${esc(nhNoi.chu_de || '')}</div>`;
+      }
+
+      const th = cn.tu_hoa_ngay || [];
+      if (th.length) {
+        h += '<div class="kicker" style="margin-top:12px">Lưu Tứ Hóa Can Ngày</div>';
+        for (const x of th) {
+          h += `<div class="hd"><b>${esc(x.hoa || '')}</b> — sao <b>${esc(x.sao || '')}</b> đóng tại cung ` +
+            `<b>${esc(x.cung_ngay || '')}</b>${x.chi ? ` (${esc(x.chi)})` : ''}` +
+            `${x.nhi_hop ? ' · <span style="color:#047857">nhị hợp</span>' : ''}` +
+            `${x.xung_chieu ? ' · <span style="color:#b45309">xung chiếu</span>' : ''}` +
+            (x.luan ? `<div style="font-size:.76rem;color:#57534e">${esc(x.luan)}</div>` : '') + '</div>';
+        }
+      }
+
+      const oSwot = [['s', 'S — Điểm mạnh', sw.S], ['w', 'W — Điểm yếu', sw.W], ['o', 'O — Cơ hội', sw.O], ['t', 'T — Rủi ro', sw.T]];
+      if (oSwot.some(([, , arr]) => (arr || []).length)) {
+        h += '<div class="kicker" style="margin-top:12px">SWOT ngày hôm nay</div><div class="swotgrid">';
+        for (const [lop, ten, arr] of oSwot) {
+          const items = (arr || []).map((s) => `<li>${esc(s)}</li>`).join('') || '<li>—</li>';
+          h += `<div class="swot ${lop}"><b>${esc(ten)}</b><ul>${items}</ul></div>`;
+        }
+        h += '</div>';
+      }
+
+      const nen = hd.nen_lam || [];
+      const tranh = hd.nen_tranh || [];
+      if (nen.length || tranh.length) {
+        h += '<div class="swotgrid" style="margin-top:10px">' +
+          `<div class="swot s"><b>3 việc nên làm</b><ul>${nen.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>` +
+          `<div class="swot w"><b>3 việc nên tránh</b><ul>${tranh.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>` +
+          '</div>';
+      }
+
+      const cung = cn.bang_12_cung_ngay || [];
+      if (cung.length) {
+        h += '<div class="kicker" style="margin-top:14px">Luận giải 12 cung theo nhật hạn</div>';
+        for (const c of cung) {
+          h += '<div style="border:1px solid #e7e5e4;border-radius:10px;padding:8px 10px;margin-top:6px;background:#fff">' +
+            `<div style="font-weight:700;color:var(--son);font-size:.82rem">${esc(c.cung || '')} ` +
+            `<span class="muted">(${esc(c.chi || '')})</span></div>`;
+          if ((c.chinh_tinh || []).length) {
+            h += `<div class="muted" style="font-size:.72rem">Hội: ${esc((c.chinh_tinh || []).join(', '))}</div>`;
+          }
+          if ((c.tu_hoa_ngay || []).length) {
+            h += `<div class="muted" style="font-size:.72rem">${esc((c.tu_hoa_ngay || []).map((x) => `${x.sao} (${x.hoa})`).join(' · '))}</div>`;
+          }
+          if (c.luan) h += `<div style="font-size:.78rem;margin-top:4px">${esc(c.luan)}</div>`;
+          if (c.nen) h += `<div style="font-size:.76rem;color:#047857;margin-top:3px">✓ Nên: ${esc(c.nen)}</div>`;
+          if (c.tranh) h += `<div style="font-size:.76rem;color:#be123c;margin-top:2px">✗ Tránh: ${esc(c.tranh)}</div>`;
+          h += '</div>';
+        }
+      }
+
+      if (khd) {
+        h += '<div class="kicker" style="margin-top:14px">Hoạch định hôm nay</div>';
+        if (khd.tong_ket) h += `<div class="hd"><b>${esc(khd.tong_ket)}</b></div>`;
+        h += '<div class="swotgrid">' +
+          `<div class="swot s"><b>Nên</b><ul>${(khd.nen || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>` +
+          `<div class="swot w"><b>Tránh</b><ul>${(khd.tranh || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>` +
+          '</div>' +
+          `<div class="swot t" style="margin-top:8px"><b>Để ý</b><ul>${(khd.de_y || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>`;
+      }
+
+      box.innerHTML = h;
+      box.style.display = h ? 'block' : 'none';
     }
 
     const CUNG_POS = {
@@ -357,13 +487,24 @@
       // Đoạn chốt hạ (định hướng chung — free)
       $('cn-chot').innerHTML = cn.doan_chot_ha ? `<p>${esc(cn.doan_chot_ha)}</p>` : '';
 
-      // Tóm tắt định hướng: 1 điểm sáng + 1 lưu ý (phần chi tiết khóa sau paywall)
-      const sw = cn.swot_ngay || {};
-      const sang = (sw.S || [])[0];
-      const luuY = (sw.W || [])[0];
-      $('cn-dinhhuong').innerHTML =
-        (sang ? `<p>✨ <b>Điểm sáng:</b> ${esc(sang)}</p>` : '') +
-        (luuY ? `<p>⚠️ <b>Lưu ý:</b> ${esc(luuY)}</p>` : '');
+      // Tóm tắt định hướng: đang trải nghiệm 9 ngày → mở trọn; hết hạn → 1 điểm sáng + 1 lưu ý
+      const conNgay = trialConNgay();
+      if (conNgay > 0) {
+        $('cn-dinhhuong').innerHTML =
+          `<p>🎁 <b>Bản trải nghiệm đầy đủ</b> — còn <b>${conNgay} ngày</b>. Hết hạn, phần chi tiết sẽ khóa lại.</p>`;
+        $('cn-lock').style.display = 'none';
+        renderCamNangFull(cn);
+      } else {
+        const sw = cn.swot_ngay || {};
+        const sang = (sw.S || [])[0];
+        const luuY = (sw.W || [])[0];
+        $('cn-dinhhuong').innerHTML =
+          (sang ? `<p>✨ <b>Điểm sáng:</b> ${esc(sang)}</p>` : '') +
+          (luuY ? `<p>⚠️ <b>Lưu ý:</b> ${esc(luuY)}</p>` : '');
+        $('cn-lock').style.display = 'block';
+        $('cn-full').innerHTML = '';
+        $('cn-full').style.display = 'none';
+      }
 
       // Nút khóa luận giải chi tiết → dẫn sang web chính (kèm sẵn thông tin sinh)
       $('lk-cn').href = upgradeUrl();
@@ -467,6 +608,9 @@
         view_year: 2026
       };
       try { localStorage.setItem(PROFILE_KEY, JSON.stringify(profile)); } catch { /* bỏ qua */ }
+      // Bắt đầu tính 9 ngày trải nghiệm đầy đủ từ lần LẬP LÁ SỐ ĐẦU TIÊN.
+      trialBatDau();
+      renderTrialBar();
       try {
         const res = await fetch(API, {
           method: 'POST',
@@ -530,6 +674,7 @@
       } catch { /* bỏ qua */ }
     }
     loadProfile();
+    renderTrialBar();
 
     // Chọn nơi sinh → tự điền kinh độ (ẩn ô nhập tay, chỉ hiện khi chọn "Nước ngoài").
     $('birth-place').addEventListener('change', (e) => {
