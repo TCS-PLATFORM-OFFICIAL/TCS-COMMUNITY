@@ -23,7 +23,7 @@ Chỉ cần nhập **ngày – giờ sinh**, bạn nhận ngay trong vài giây:
 | 🌐 **Toàn cảnh TCS hôm nay** | Nhật báo vĩ mô + TCI Morning Brief + Macro Risks rút gọn |
 | 📈 **Nhịp 4 trục cuộc đời** | Nhìn nhanh các mốc thăng trầm chính |
 
-> 🎁 **9 NGÀY ĐẦU — MỞ TRỌN CẨM NANG HÀNG NGÀY (trải nghiệm đầy đủ):** trong **9 ngày** kể từ lần lập lá số đầu tiên, app mở đầy đủ phần luận giải hôm nay: **Lưu Tứ Hóa · SWOT 4 ô · 3 việc nên làm / nên tránh · Luận giải 12 cung theo nhật hạn · Hoạch định hôm nay**. Hết 9 ngày, phần chi tiết tự khóa lại (app trở về bản miễn phí rút gọn như trước) — muốn xem tiếp thì đăng ký TCS-PLATFORM.
+> 🎁 **Muốn xem bản đầy đủ 9 ngày (miễn phí)?** Đăng nhập tài khoản trên **[thaiatkimhoa.net](https://thaiatkimhoa.net/dinh-huong-ca-nhan)** — lần đầu vào trang Tử Vi, hệ thống tự mở **9 ngày trải nghiệm đầy đủ** (Lưu Tứ Hóa · SWOT 4 ô · 3 việc nên làm / nên tránh · Luận giải 12 cung theo nhật hạn · Hoạch định hôm nay). Trải nghiệm tính theo **tài khoản** (không theo máy) nên đổi máy hay xoá dữ liệu trình duyệt vẫn tính đúng; hết 9 ngày phần chi tiết khoá lại — mở trọn vĩnh viễn bằng **Bản Đồ Vận Mệnh 399.000đ/năm**.
 
 > 💡 **Vì sao nên dùng?** Bạn không cần thuộc lòng hàng trăm sao. App làm sẵn phép tính chuẩn và diễn giải bằng **tiếng Việt đời thường, dễ hiểu** — để bạn hiểu nhịp của mình hôm nay: nên chủ động việc gì, nên cẩn trọng chỗ nào.
 
@@ -97,7 +97,7 @@ Chỉ cần hướng dẫn tôi mở bằng trình duyệt (Chrome/Edge) là đ�
 | Đại vận 10 năm | ✅ | ✅ |
 | Lịch âm dương + ghi chú + nhật ký | ✅ | ✅ |
 | Cẩm Nang Hàng Ngày (nhật hạn, SWOT ngày, hoạch định, toàn cảnh) | ✅ | ✅ |
-| **Luận giải hôm nay đầy đủ** (Tứ Hóa · SWOT 4 ô · 3 nên/tránh · 12 cung · hoạch định) | 🎁 **9 ngày đầu** | ✅ |
+| **Luận giải hôm nay đầy đủ** (Tứ Hóa · SWOT 4 ô · 3 nên/tránh · 12 cung · hoạch định) | 🎁 **9 ngày** khi đăng nhập thaiatkimhoa.net | ✅ |
 | Tóm tắt Mệnh–Thân + Nhịp 4 trục | ✅ | ✅ |
 | **Ma trận SWOT 2×2 chuyên sâu** (từng cung/chủ đề) | 🔒 | ✅ |
 | **13 Chuyên Đề 5 Khối** (Sự nghiệp, Tài bạch, Hôn nhân, Sức khỏe…) | 🔒 | ✅ |
