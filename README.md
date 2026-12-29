@@ -23,6 +23,17 @@
 
 ---
 
+## 🔒 Bằng chứng công khai trước kỳ — Thiên Cơ Sách 2027
+
+Bộ dự báo 2027 (144 ô, hợp nhất 2 nguồn độc lập) được **niêm phong công khai ngày 29/12/2026** bằng SHA-256 + OpenTimestamps (khóa vào blockchain Bitcoin).
+Nội dung dự báo **không** công bố (sản phẩm thu phí) — chỉ công bố mã băm để bên thứ ba tự kiểm chứng khi mở niêm phong.
+
+- 📁 [attestations/2027/](attestations/2027/) — mã băm + bằng chứng OpenTimestamps + hướng dẫn tự kiểm
+- 📊 [track-record/](track-record/) — kết quả đo lường công khai (2025–2026: 397/415 ô, 66,1% khớp chặt)
+- 🏷️ Bản phát hành: `v2027.0-preregistered-20261229`
+
+---
+
 ## What is this?
 
 `tcs-macro-pulse` is the **open-source L1-L3 macro data pipeline** powering [TCS-PLATFORM](https://tcs-platform-rust.vercel.app) — a Vietnamese investment intelligence system.

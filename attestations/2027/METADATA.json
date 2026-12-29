@@ -1,0 +1,69 @@
+{
+  "attestation_id": "TCS-2027-EXANTE-20261229",
+  "product": "Thien Co Sach 2027 (Dinh Mui)",
+  "sealed_at_utc": "2026-12-29T04:09:41.220423+00:00",
+  "sealed_date_ict": "2026-12-29",
+  "ots_stamped_at_ict": "2026-12-29T11:24:20+07:00",
+  "content": {
+    "canonical_filename_private": "forecast_2027_parsed.json",
+    "archive_filename_private": "forecast_2027_preregistered_20261229.json",
+    "content_sha256": "5e2d85bd7c65b4073a7e2166b6741aa40062c828e6ab5126658a2dbc3badffa1",
+    "bytes": 671712,
+    "published": false,
+    "published_note": "Noi dung du bao KHONG cong bo (san pham thu phi). Chi cong bo ma bam + bang chung thoi gian."
+  },
+  "structure": {
+    "cells": 144,
+    "months": 12,
+    "dien_tien_per_month": 12,
+    "producers": {
+      "EXCEL+FACTORY": 144,
+      "FACTORY": 0
+    },
+    "date_range": {
+      "min_start": "2026-12-09",
+      "max_end": "2027-11-28"
+    },
+    "missing_date_window": 0,
+    "duplicate_id": 0,
+    "parser_version": "v2",
+    "schema_version": "tcf-foresight-v0.1.0"
+  },
+  "opentimestamps": {
+    "calendars": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "state": "PENDING_BITCOIN_CONFIRMATION",
+    "upgrade_note": "Chay `ots upgrade` sau 3-6 gio de khoa so hieu block Bitcoin vao file .ots"
+  },
+  "files": [
+    {
+      "name": "forecast_2027_parsed.json.ots",
+      "bytes": 735,
+      "sha256": "26c057eff349766a28ca02af4f861e1805ab6ebdb5876c99d36a44c0eb1d2933"
+    },
+    {
+      "name": "forecast_2027_parsed.json.sha256",
+      "bytes": 92,
+      "sha256": "3995efcd965621d50aade7b691bc23cd0fe7e8132ec39499a54be1e18b75ea36"
+    },
+    {
+      "name": "forecast_2027_preregistered_20261229.sha256",
+      "bytes": 108,
+      "sha256": "23ce6ba60cb09a0effbbe32499c2d9c4043e1ca9b2c7d520e8ed929a0738eb8f"
+    },
+    {
+      "name": "forecast_2027_preregistered_20261229.sha256.ots",
+      "bytes": 840,
+      "sha256": "471c2119f5a51f7fc6ab1d5f13ddb04783293c54270eb753a5d26f47b2545a69"
+    },
+    {
+      "name": "PROOF_PENDING_ATTESTATIONS.txt",
+      "bytes": 5115,
+      "sha256": "1d8080ef71a0db68a4465bda84e57c0f22969085430b651004b2e55a7b9c4056"
+    }
+  ]
+}

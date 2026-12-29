@@ -28,3 +28,12 @@ htmlcov/
 !tcs-tuvi-free/frontend-lite/manifest.json
 !tcs-tuvi-free/src-tauri/tauri.conf.json
 *.log
+
+# ─── Bằng chứng công khai 2027 (chỉ hash + OpenTimestamps, KHÔNG chứa nội dung dự báo) ───
+!attestations/2027/*.json
+
+# Chặn tuyệt đối nội dung dự báo thô (sản phẩm thu phí) lọt vào repo công khai
+forecast_2027_parsed.json
+forecast_2027_preregistered_*.json
+data/thien_co_sach/
+2027n/
