@@ -4,7 +4,7 @@
   "sealed_at_utc": "2026-12-29T04:09:41.220423+00:00",
   "sealed_date_ict": "2026-12-29",
   "ots_stamped_at_ict": "2026-12-29T11:24:20+07:00",
-  "metadata_refreshed_at_ict": "2026-12-29T11:26:16+07:00",
+  "metadata_refreshed_at_ict": "2026-12-29T11:27:46+07:00",
   "content": {
     "canonical_filename_private": "forecast_2027_parsed.json",
     "archive_filename_private": "forecast_2027_preregistered_20261229.json",
@@ -63,8 +63,8 @@
     },
     {
       "name": "PROOF_PENDING_ATTESTATIONS.txt",
-      "bytes": 5115,
-      "sha256": "1d8080ef71a0db68a4465bda84e57c0f22969085430b651004b2e55a7b9c4056"
+      "bytes": 5023,
+      "sha256": "fe537b28d4bdf49bf97f8fc4f9a158d17e3e38def9d2116699c8e2228e8400b6"
     },
     {
       "name": "README_ATTESTATION.md",
