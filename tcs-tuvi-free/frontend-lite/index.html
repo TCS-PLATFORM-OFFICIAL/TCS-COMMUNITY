@@ -260,7 +260,26 @@
     const API = 'https://tcs-backend-ytu6.onrender.com/api/tuvi/lite-preview';
     const CAMNANG_API = 'https://tcs-backend-ytu6.onrender.com/api/tuvi/cam-nang-ngay';
     const UPGRADE = 'https://thaiatkimhoa.net/dinh-huong-ca-nhan';
+    const EVENT_API = 'https://tcs-backend-ytu6.onrender.com/api/v1/analytics/event';
     let current = null;
+
+    // 30/12/2026 (Owner duyệt B): đếm lượt dùng app (không thu thập họ tên/SĐT/email).
+    // Gửi action + category thôi; lỗi mạng thì bỏ qua, không ảnh hưởng người dùng.
+    function track(action) {
+      try {
+        void fetch(EVENT_API, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            action, category: 'tuvi_free_app', label: '',
+            path: location.pathname, referrer: document.referrer || '',
+            timestamp: new Date().toISOString()
+          }),
+          keepalive: true
+        }).catch(() => undefined);
+      } catch (e) { /* bỏ qua */ }
+    }
+    track('app_open');
 
     const $ = (id) => document.getElementById(id);
     const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -342,7 +361,10 @@
       }
       $('truc').innerHTML = trucHtml || '<p>Chưa có dữ liệu.</p>';
 
-      ['lk-swot','lk-cd','lk-ai','lk-tcs','lk-pdf'].forEach((id) => { $(id).href = upgradeUrl(); });
+      ['lk-swot','lk-cd','lk-ai','lk-tcs','lk-pdf'].forEach((id) => {
+        $(id).href = upgradeUrl();
+        $(id).onclick = () => track('upgrade_click');
+      });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -477,6 +499,7 @@
         const d = await res.json();
         if (!res.ok) throw new Error(d.detail || 'Lỗi máy chủ');
         if (d.bi_gioi_han) { $('err').textContent = d.thong_bao || 'Quá lượt, thử lại sau.'; return; }
+        track('chart_created');
         render({ ...d, profile });
         // Cẩm Nang Hàng Ngày (miễn phí) — gọi thêm, không chặn nếu lỗi.
         try {
